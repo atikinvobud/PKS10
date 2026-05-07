@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Incident Management</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 30px;
+    background: #eef2f7;
+    font-size: 18px;
+}
+
+/* INPUTS */
+input, select, button {
+    padding: 10px;
+    font-size: 16px;
+}
+
+input, select {
+    width: 260px;
+}
+
+/* BUTTONS */
+button {
+    cursor: pointer;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 6px;
+    margin-right: 5px;
+}
+
+button:disabled {
+    background: gray;
+}
+
+/* ERRORS */
+.error {
+    border: 2px solid red;
+}
+
+.error-text {
+    color: red;
+    font-size: 13px;
+}
+
+/* LOADING */
+#loading {
+    display: none;
+    color: blue;
+    margin-top: 10px;
+}
+
+/* CONTROLS */
+#controls_row {
+    display: flex;
+    align-items: flex-end;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 15px 0;
+}
+
+.control_group {
+    display: flex;
+    flex-direction: column;
+}
+
+.control_group label {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+/* TABLE */
+table {
+    margin-top: 20px;
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}
+
+tr.selected {
+    background: #d0ebff;
+}
+</style>
+</head>
+<body>
+
+<h2>Incident Registration</h2>
+
+<!-- ===== FORM ===== -->
+<div id="form_container">
+
+<div class="control_group">
+    <label for="incident_title">Incident Title</label>
+    <input id="incident_title" placeholder="Enter title">
+</div>
+
+<div class="control_group">
+    <label for="reporter">Reporter</label>
+    <input id="reporter" placeholder="Enter reporter name">
+</div>
+
+<div class="control_group">
+    <label for="system">System</label>
+    <select id="system">
+        <option value="">Select System</option>
+        <option>Authentication Server</option>
+        <option>Database</option>
+        <option>Web Portal</option>
+        <option>Internal Network</option>
+    </select>
+</div>
+
+<div class="control_group">
+    <label for="severity">Severity</label>
+    <select id="severity">
+        <option value="">Select Severity</option>
+        <option>Low</option>
+        <option>Medium</option>
+        <option>High</option>
+        <option>Critical</option>
+    </select>
+</div>
+
+<button id="btn_report">Report Incident</button>
+
+</div>
+
+<h3>Controls</h3>
+
+<!-- ===== CONTROL PANEL ===== -->
+<div id="controls_row">
+
+    <button id="btn_start" disabled>Start Investigation</button>
+    <button id="btn_close" disabled>Close Incident</button>
+
+    <div class="control_group">
+        <label for="filter_severity">Filter by Severity</label>
+        <select id="filter_severity">
+            <option value="All">All</option>
+            <option>Low</option>
+            <option>Medium</option>
+            <option>High</option>
+            <option>Critical</option>
+        </select>
+    </div>
+
+    <div class="control_group">
+        <label for="search">Search by Title</label>
+        <input id="search" placeholder="Search incident title">
+    </div>
+
+</div>
+
+<div id="loading">Loading...</div>
+
+<table id ="incident_table">
+<thead>
+<tr>
+<th>ID</th>
+<th>Title</th>
+<th>Reporter</th>
+<th>System</th>
+<th>Severity</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody id="table_body"></tbody>
+</table>
+
+<script>
+let incidents = [];
+let selectedId = null;
+let idCounter = 1;
+
+// elements
+const titleInput = incident_title;
+const reporterInput = reporter;
+const systemSelect = system;
+const severitySelect = severity;
+
+const btnReport = btn_report;
+const btnStart = btn_start;
+const btnClose = btn_close;
+
+// ===== ERRORS =====
+function createError(input, id, text) {
+    input.classList.add("error");
+
+    if (!document.getElementById(id)) {
+        const div = document.createElement("div");
+        div.id = id;
+        div.className = "error-text";
+        div.innerText = text;
+        input.after(div);
+    }
+}
+
+function removeError(input, id) {
+    input.classList.remove("error");
+    const el = document.getElementById(id);
+    if (el) el.remove();
+}
+
+// ===== VALIDATION =====
+function validateTitle() {
+    if (titleInput.value.length < 5) {
+        createError(titleInput, "error_title", "Minimum 5 characters");
+        return false;
+    }
+    removeError(titleInput, "error_title");
+    return true;
+}
+
+function validateReporter() {
+    if (!/^[\p{L}\s]+$/u.test(reporterInput.value) || reporterInput.value.length < 3) {
+        createError(reporterInput, "error_reporter", "Only letters (any language)");
+        return false;
+    }
+    removeError(reporterInput, "error_reporter");
+    return true;
+}
+
+function validateSystem() {
+    if (systemSelect.value === "") {
+        createError(systemSelect, "error_system", "Select system");
+        return false;
+    }
+    removeError(systemSelect, "error_system");
+    return true;
+}
+
+function validateSeverity() {
+    if (severitySelect.value === "") {
+        createError(severitySelect, "error_severity", "Select severity");
+        return false;
+    }
+    removeError(severitySelect, "error_severity");
+    return true;
+}
+
+function validateForm() {
+    return validateTitle() && validateReporter() && validateSystem() && validateSeverity();
+}
+
+function updateReportButton() {
+    btnReport.disabled = !validateForm();
+}
+
+// ===== TABLE =====
+function renderTable(data) {
+    table_body.innerHTML = "";
+
+    if (data.length === 0) {
+        table_body.innerHTML = "<tr><td colspan='6'>No incidents found</td></tr>";
+        return;
+    }
+
+    data.forEach(i => {
+        const tr = document.createElement("tr");
+        tr.id = `row_${i.id}`;
+
+        if (i.id === selectedId) tr.classList.add("selected");
+
+        tr.innerHTML = `
+        <td>${i.id}</td>
+        <td>${i.title}</td>
+        <td>${i.reporter}</td>
+        <td>${i.system}</td>
+        <td>${i.severity}</td>
+        <td>${i.status}</td>
+        `;
+
+        // ✅ БЕЗ ЗАДЕРЖКИ
+        tr.onclick = () => {
+            selectedId = i.id;
+            updateControls();
+
+            document.querySelectorAll("#table_body tr")
+                .forEach(r => r.classList.remove("selected"));
+
+            tr.classList.add("selected");
+        };
+
+        table_body.appendChild(tr);
+    });
+}
+
+// ===== FILTER + SEARCH (ОСТАЁТСЯ С ЗАДЕРЖКОЙ) =====
+function renderFiltered() {
+    loading.style.display = "block";
+
+    setTimeout(() => {
+        let filtered = incidents.filter(i =>
+            (filter_severity.value === "All" || i.severity === filter_severity.value) &&
+            i.title.toLowerCase().includes(search.value.toLowerCase())
+        );
+
+        loading.style.display = "none";
+        renderTable(filtered);
+    }, 1000);
+}
+
+// ===== CONTROLS =====
+function getSelected() {
+    return incidents.find(i => i.id === selectedId);
+}
+
+function updateControls() {
+    const i = getSelected();
+
+    if (!i) {
+        btnStart.disabled = true;
+        btnClose.disabled = true;
+        return;
+    }
+
+    btnStart.disabled = i.status !== "Reported";
+    btnClose.disabled = i.status === "Resolved";
+}
+
+// ===== ACTIONS =====
+btnStart.onclick = () => {
+    const i = getSelected();
+    if (!i || i.status !== "Reported") return;
+
+    loading.style.display = "block";
+
+    setTimeout(() => {
+        i.status = "Investigating";
+        loading.style.display = "none";
+        renderFiltered();
+        updateControls();
+    }, 1500);
+};
+
+btnClose.onclick = () => {
+    const i = getSelected();
+    if (!i || i.status === "Resolved") return;
+
+    loading.style.display = "block";
+
+    setTimeout(() => {
+        i.status = "Resolved";
+        loading.style.display = "none";
+        renderFiltered();
+        updateControls();
+    }, 1500);
+};
+
+// ===== ADD =====
+btnReport.onclick = () => {
+    if (!validateForm()) return;
+
+    loading.style.display = "block";
+
+    setTimeout(() => {
+        incidents.push({
+            id: idCounter++,
+            title: titleInput.value,
+            reporter: reporterInput.value,
+            system: systemSelect.value,
+            severity: severitySelect.value,
+            status: "Reported"
+        });
+
+        loading.style.display = "none";
+
+        titleInput.value = "";
+        reporterInput.value = "";
+        systemSelect.value = "";
+        severitySelect.value = "";
+
+        validateTitle();
+        validateReporter();
+        validateSystem();
+        validateSeverity();
+
+        renderFiltered();
+    }, 2000);
+};
+
+// ===== EVENTS =====
+titleInput.oninput = () => { validateTitle(); updateReportButton(); };
+reporterInput.oninput = () => { validateReporter(); updateReportButton(); };
+systemSelect.onchange = () => { validateSystem(); updateReportButton(); };
+severitySelect.onchange = () => { validateSeverity(); updateReportButton(); };
+
+filter_severity.onchange = renderFiltered;
+search.oninput = renderFiltered;
+
+// init
+validateTitle();
+validateReporter();
+validateSystem();
+validateSeverity();
+updateReportButton();
+renderFiltered();
+</script>
+
+</body>
+</html>

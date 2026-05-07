@@ -1,0 +1,81 @@
+2026-05-05T17:18:51+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:19:00+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\85a9ed54-4673-46fa-b8e6-f2bf01721366\matrix_227.py
+2026-05-05T17:19:20+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\85a9ed54-4673-46fa-b8e6-f2bf01721366\matrix_227.py Ошибка: Элемент не найден: XPATH=//button[contains(@id,'btn_report_')]
+2026-05-05T17:19:20+0300 Окно выполнения: Процесс 1: ERROR:  ["Элемент не найден: XPATH=//button[contains(@id,'btn_report_')]"]
+2026-05-05T17:19:32+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:20:51+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:20:55+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\50c8f43d-cc14-4d2a-848c-a15bd69179b8\matrix_227.py
+2026-05-05T17:21:21+0300 INFO: Завершение работы робота
+2026-05-05T17:21:21+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:22:40+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:22:44+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\d6cf55a3-ff66-4838-9864-5646f7d7970a\matrix_227.py
+2026-05-05T17:23:10+0300 INFO: Завершение работы робота
+2026-05-05T17:23:10+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:23:59+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:24:03+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\b49fe7c8-71c5-4e08-81eb-426634053b76\matrix_227.py
+2026-05-05T17:24:42+0300 INFO: Завершение работы робота
+2026-05-05T17:24:45+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:24:48+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:24:51+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\a10551c5-8e01-42df-bd22-b7997eaf037b\matrix_227.py
+2026-05-05T17:25:31+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\a10551c5-8e01-42df-bd22-b7997eaf037b\matrix_227.py Ошибка: list index out of range
+2026-05-05T17:25:31+0300 Окно выполнения: Процесс 1: ERROR:  ["list index out of range"]
+2026-05-05T17:25:34+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:25:52+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:25:56+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\4dd930a1-bb61-4013-9a45-01746b0e9696\matrix_227.py
+2026-05-05T17:26:32+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\4dd930a1-bb61-4013-9a45-01746b0e9696\matrix_227.py
+2026-05-05T17:26:34+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:26:46+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:26:49+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\6ed469ab-6371-47d9-8b50-17b86d71ade8\matrix_227.py
+2026-05-05T17:27:20+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\6ed469ab-6371-47d9-8b50-17b86d71ade8\matrix_227.py Ошибка: list index out of range
+2026-05-05T17:27:20+0300 Окно выполнения: Процесс 1: ERROR:  ["list index out of range"]
+2026-05-05T17:27:29+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:27:56+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:28:00+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\a93aeed0-8388-4b10-b237-cc50a97bbc40\matrix_227.py
+2026-05-05T17:28:35+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\a93aeed0-8388-4b10-b237-cc50a97bbc40\matrix_227.py Ошибка: list index out of range
+2026-05-05T17:28:35+0300 Окно выполнения: Процесс 1: ERROR:  ["list index out of range"]
+2026-05-05T17:28:39+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:28:58+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:29:02+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\ebfb1729-11c8-4c78-b6df-0c5f8a60d57e\matrix_227.py
+2026-05-05T17:29:51+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\ebfb1729-11c8-4c78-b6df-0c5f8a60d57e\matrix_227.py
+2026-05-05T17:29:53+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:29:59+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:30:02+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\7922f125-9d41-4903-8eef-cf4b5ccbda9f\matrix_227.py
+2026-05-05T17:30:44+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\7922f125-9d41-4903-8eef-cf4b5ccbda9f\matrix_227.py Ошибка: list index out of range
+2026-05-05T17:30:44+0300 Окно выполнения: Процесс 1: ERROR:  ["list index out of range"]
+2026-05-05T17:31:00+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:31:35+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:31:39+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\553d762b-25fd-40d0-84e5-f1bdca4950ed\matrix_227.py
+2026-05-05T17:32:30+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\553d762b-25fd-40d0-84e5-f1bdca4950ed\matrix_227.py Ошибка: list index out of range
+2026-05-05T17:32:30+0300 Окно выполнения: Процесс 1: ERROR:  ["list index out of range"]
+2026-05-05T17:32:34+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:33:22+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:33:25+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\7575e20f-e79b-4282-9776-a33433eb94d7\matrix_227.py
+2026-05-05T17:33:55+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\7575e20f-e79b-4282-9776-a33433eb94d7\matrix_227.py Ошибка: list index out of range
+2026-05-05T17:33:55+0300 Окно выполнения: Процесс 1: ERROR:  ["list index out of range"]
+2026-05-05T17:33:58+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:35:31+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:35:35+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\ba3eebf2-8f99-402c-8ed6-43af77e4d524\matrix_227.py
+2026-05-05T17:35:53+0300 INFO: Завершение работы робота
+2026-05-05T17:35:53+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:36:21+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:36:25+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\f99f728d-f6fc-4011-962e-69de122166ca\matrix_227.py
+2026-05-05T17:36:48+0300 INFO: Завершение работы робота
+2026-05-05T17:36:50+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:39:42+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:39:45+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\11efadab-ee58-4058-ba6b-97a90f202e70\matrix_227.py
+2026-05-05T17:40:10+0300 INFO: Завершение работы робота
+2026-05-05T17:40:13+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:40:15+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:40:19+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\ce58f4fb-7287-4929-92ad-eb03c1d9c439\matrix_227.py
+2026-05-05T17:40:54+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\ce58f4fb-7287-4929-92ad-eb03c1d9c439\matrix_227.py Ошибка: list index out of range
+2026-05-05T17:40:54+0300 Окно выполнения: Процесс 1: ERROR:  ["list index out of range"]
+2026-05-05T17:40:56+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:41:31+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:41:35+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\7b3f465f-5429-4589-8589-471dba93f032\matrix_227.py
+2026-05-05T17:42:11+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\7b3f465f-5429-4589-8589-471dba93f032\matrix_227.py Ошибка: list index out of range
+2026-05-05T17:42:11+0300 Окно выполнения: Процесс 1: ERROR:  ["list index out of range"]
+2026-05-05T17:42:14+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:42:28+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-05T17:42:32+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\d0ef7aa0-1437-4a2f-9246-a3144355a1d5\matrix_227.py
+2026-05-05T17:43:11+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\d0ef7aa0-1437-4a2f-9246-a3144355a1d5\matrix_227.py
+2026-05-05T17:43:13+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json

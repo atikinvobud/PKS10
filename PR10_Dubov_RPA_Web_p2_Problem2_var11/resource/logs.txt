@@ -1,0 +1,85 @@
+{'time': '2026-05-07 11:32:27', 'action': 'StartingAplication', 'tittle': 'SuccesfullStarting', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:28', 'action': 'AddedIncident', 'tittle': 'added tittle value Unauthorized access attempt', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:28', 'action': 'AddedIncident', 'tittle': 'added reporter value Ivan Petrov', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:29', 'action': 'AddedIncident', 'tittle': 'added system value Authentication Server', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:29', 'action': 'AddedIncident', 'tittle': 'added severity value Critical', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:29', 'action': 'AddedIncident', 'tittle': 'CheckedDutton', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:29', 'action': 'AddedIncident', 'tittle': 'AddedRow', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:33', 'action': 'AddedIncident', 'tittle': 'added tittle value Suspicious database query', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:33', 'action': 'AddedIncident', 'tittle': 'added reporter value Anna Smirnova', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:34', 'action': 'AddedIncident', 'tittle': 'added system value Database', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:34', 'action': 'AddedIncident', 'tittle': 'added severity value High', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:34', 'action': 'AddedIncident', 'tittle': 'CheckedDutton', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:34', 'action': 'AddedIncident', 'tittle': 'AddedRow', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:38', 'action': 'AddedIncident', 'tittle': 'added tittle value Phishing email detected', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:38', 'action': 'AddedIncident', 'tittle': 'added reporter value Dmitry Orlov', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:38', 'action': 'AddedIncident', 'tittle': 'added system value Web Portal', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:39', 'action': 'AddedIncident', 'tittle': 'added severity value Medium', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:39', 'action': 'AddedIncident', 'tittle': 'CheckedDutton', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:39', 'action': 'AddedIncident', 'tittle': 'AddedRow', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:43', 'action': 'AddedIncident', 'tittle': 'added tittle value Unusual network traffic', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:43', 'action': 'AddedIncident', 'tittle': 'added reporter value Olga Ivanova', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:43', 'action': 'AddedIncident', 'tittle': 'added system value Internal Network', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:44', 'action': 'AddedIncident', 'tittle': 'added severity value High', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:44', 'action': 'AddedIncident', 'tittle': 'CheckedDutton', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:44', 'action': 'AddedIncident', 'tittle': 'AddedRow', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:47', 'action': 'AddedIncident', 'tittle': 'added tittle value Failed login attempts', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:48', 'action': 'AddedIncident', 'tittle': 'added reporter value Sergey Kuznetsov', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:48', 'action': 'AddedIncident', 'tittle': 'added system value Authentication Server', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:48', 'action': 'AddedIncident', 'tittle': 'added severity value Critical', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:48', 'action': 'AddedIncident', 'tittle': 'CheckedDutton', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:49', 'action': 'AddedIncident', 'tittle': 'AddedRow', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:52', 'action': 'AddedIncident', 'tittle': 'added tittle value Malware detected on workstation', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:53', 'action': 'AddedIncident', 'tittle': 'added reporter value Elena Volkova', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:53', 'action': 'AddedIncident', 'tittle': 'added system value Internal Network', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:53', 'action': 'AddedIncident', 'tittle': 'added severity value Critical', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:53', 'action': 'AddedIncident', 'tittle': 'CheckedDutton', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:54', 'action': 'AddedIncident', 'tittle': 'AddedRow', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:57', 'action': 'AddedIncident', 'tittle': 'added tittle value Data exfiltration attempt', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:58', 'action': 'AddedIncident', 'tittle': 'added reporter value Pavel Morozov', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:58', 'action': 'AddedIncident', 'tittle': 'added system value Database', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:58', 'action': 'AddedIncident', 'tittle': 'added severity value Critical', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:58', 'action': 'AddedIncident', 'tittle': 'CheckedDutton', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:32:58', 'action': 'AddedIncident', 'tittle': 'AddedRow', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:02', 'action': 'AddedIncident', 'tittle': 'added tittle value Privilege escalation attempt', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:03', 'action': 'AddedIncident', 'tittle': 'added reporter value Irina Lebedeva', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:03', 'action': 'AddedIncident', 'tittle': 'added system value Authentication Server', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:03', 'action': 'AddedIncident', 'tittle': 'added severity value High', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:03', 'action': 'AddedIncident', 'tittle': 'CheckedDutton', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:03', 'action': 'AddedIncident', 'tittle': 'AddedRow', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:07', 'action': 'AddedIncident', 'tittle': 'added tittle value Suspicious API call', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:07', 'action': 'AddedIncident', 'tittle': 'added reporter value Maxim Kozlov', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:08', 'action': 'AddedIncident', 'tittle': 'added system value Web Portal', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:08', 'action': 'AddedIncident', 'tittle': 'added severity value Medium', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:08', 'action': 'AddedIncident', 'tittle': 'CheckedDutton', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:08', 'action': 'AddedIncident', 'tittle': 'AddedRow', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:12', 'action': 'AddedIncident', 'tittle': 'added tittle value Unauthorized file access', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:12', 'action': 'AddedIncident', 'tittle': 'added reporter value Natalia Sokolova', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:13', 'action': 'AddedIncident', 'tittle': 'added system value Database', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:13', 'action': 'AddedIncident', 'tittle': 'added severity value High', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:13', 'action': 'AddedIncident', 'tittle': 'CheckedDutton', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:13', 'action': 'AddedIncident', 'tittle': 'AddedRow', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:16', 'action': 'StartedInvestigation', 'tittle': 'row 1 changed status to investigating', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:19', 'action': 'StartedInvestigation', 'tittle': 'row 2 changed status to investigating', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:21', 'action': 'StartedInvestigation', 'tittle': 'row 3 changed status to investigating', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:23', 'action': 'StartedInvestigation', 'tittle': 'row 4 changed status to investigating', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:25', 'action': 'StartedInvestigation', 'tittle': 'row 5 changed status to investigating', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:28', 'action': 'StartedInvestigation', 'tittle': 'row 6 changed status to investigating', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:30', 'action': 'StartedInvestigation', 'tittle': 'row 7 changed status to investigating', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:32', 'action': 'StartedInvestigation', 'tittle': 'row 8 changed status to investigating', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:34', 'action': 'StartedInvestigation', 'tittle': 'row 9 changed status to investigating', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:37', 'action': 'StartedInvestigation', 'tittle': 'row 10 changed status to investigating', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:39', 'action': 'CloseIncident', 'tittle': 'row 1 changed status to resolved', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:41', 'action': 'CloseIncident', 'tittle': 'row 5 changed status to resolved', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:43', 'action': 'CloseIncident', 'tittle': 'row 6 changed status to resolved', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:46', 'action': 'CloseIncident', 'tittle': 'row 7 changed status to resolved', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:49', 'action': 'Filter', 'tittle': 'incorrect severity critical filter', 'severity': 'Main', 'result': 'Error'}
+{'time': '2026-05-07 11:33:49', 'action': 'Filter', 'tittle': 'incorrect severity critical filter', 'severity': 'Main', 'result': 'Error'}
+{'time': '2026-05-07 11:33:49', 'action': 'Filter', 'tittle': 'incorrect severity critical filter', 'severity': 'Main', 'result': 'Error'}
+{'time': '2026-05-07 11:33:49', 'action': 'Filter', 'tittle': 'incorrect severity critical filter', 'severity': 'Main', 'result': 'Error'}
+{'time': '2026-05-07 11:33:49', 'action': 'Filter', 'tittle': 'correct severity critical filter', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:55', 'action': 'FilledSearch', 'tittle': 'added search value database', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:55', 'action': 'Search', 'tittle': 'correct search database', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:59', 'action': 'FilledSearch', 'tittle': 'added search value ', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:33:59', 'action': 'CheckTable', 'tittle': 'RowCount', 'severity': 'Main', 'result': 'Success'}
+{'time': '2026-05-07 11:34:13', 'action': 'EndProcess', 'tittle': 'EndProcess', 'severity': 'Main', 'result': 'Success'}

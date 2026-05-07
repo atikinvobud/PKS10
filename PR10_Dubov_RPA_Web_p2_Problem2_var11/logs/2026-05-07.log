@@ -1,0 +1,29 @@
+2026-05-07T11:19:21+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-07T11:19:31+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\f3e66128-f0e2-445c-9f45-9e004c3f0b88\matrix_227.py
+2026-05-07T11:19:55+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\f3e66128-f0e2-445c-9f45-9e004c3f0b88\matrix_227.py Ошибка: Элемент не найден: ID=incident_title
+2026-05-07T11:19:55+0300 Окно выполнения: Процесс 1: ERROR:  ["Элемент не найден: ID=incident_title"]
+2026-05-07T11:19:58+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-07T11:20:19+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-07T11:20:23+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\7d20ce92-632a-4219-86e9-84a24316e5ba\matrix_227.py
+2026-05-07T11:20:42+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-07T11:21:27+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-07T11:21:31+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\e594693c-8a7f-4fd9-b3f2-acad12fba65e\matrix_227.py
+2026-05-07T11:22:36+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-07T11:22:45+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-07T11:22:48+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\72100ebc-818c-41cb-9b49-e1cba3807e58\matrix_227.py
+2026-05-07T11:23:43+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-07T11:24:14+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-07T11:24:17+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\849fa1ea-f8a2-4294-ac9c-94e954889755\matrix_227.py
+2026-05-07T11:25:35+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-07T11:26:40+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-07T11:26:44+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\f35610ff-1805-4665-8899-e67425014044\matrix_227.py
+2026-05-07T11:30:31+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\f35610ff-1805-4665-8899-e67425014044\matrix_227.py
+2026-05-07T11:30:34+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-07T11:32:17+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-07T11:32:21+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\9330b18c-a97a-43af-ab18-b86f9ddcbfa6\matrix_227.py
+2026-05-07T11:34:13+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\9330b18c-a97a-43af-ab18-b86f9ddcbfa6\matrix_227.py
+2026-05-07T11:34:16+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-07T11:40:18+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
+2026-05-07T11:40:21+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\1e7b0df0-c5ad-469b-b9d4-e85aac80265a\matrix_227.py
+2026-05-07T11:42:47+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\resource\1e7b0df0-c5ad-469b-b9d4-e85aac80265a\matrix_227.py
+2026-05-07T11:42:49+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR10_Dubov_RPA_Web_p2_Problem2_var11\process\Процесс 1.json
